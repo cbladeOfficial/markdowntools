@@ -11,3 +11,6 @@ https://github.com/cevin15/MDTool
 # Downloads and Documentation
 https://community.appinventor.mit.edu/t/free-markdowntools-tools-to-operate-with-markdown/115584
 (or check the GitHub releases)
+
+# Thanks
+Thank you to `furstxd` for contributing to project with a Pull Request.
